@@ -1,0 +1,29 @@
+# build output
+bin/
+obj/
+out/
+*.user
+.vs/
+
+# Android (android/)
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.cxx/
+**/.idea/
+*.apk
+*.aab
+**/local.properties
+**/signing/
+*.jks
+*.keystore
+**/keystore.properties
+
+# scrcpy · adb (tools/fetch.ps1 이 받아 확인함)
+tools/bin/
+helper/build/
+
+# 시험 결과
+/work/
+/shots/
+__pycache__/

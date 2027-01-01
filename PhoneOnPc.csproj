@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    PhoneOnPc : ADB 로 Android 기기를 다루는 앱 + CLI (scrcpy 화면 미러링 포함)
+    .NET Framework 4.8 (Windows 10/11 기본 내장) → 런타임 설치 없이 실행.  빌드: dotnet build -c Release
+    먼저 tools/fetch.ps1 로 공식 scrcpy 묶음을 받아야 함 (SHA-256 확인)
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>PhoneOnPc</AssemblyName>
+    <RootNamespace>PhoneOnPc</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Version>0.11.0</Version>
+    <Product>PhoneOnPc</Product>
+    <Company>NAMU.LABS</Company>
+    <AssemblyTitle>PhoneOnPc</AssemblyTitle>
+    <Description>Control Android devices over ADB, wired or wireless</Description>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>ko</SatelliteResourceLanguages>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="QRCoder" Version="1.6.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Management" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="docs\**;docs-src\**;android\**;branding\**;helper\**;tests\**;tools\**;bin\**;obj\**;work\**" />
+    <EmbeddedResource Include="src\i18n_en.tsv" LogicalName="i18n_en.tsv" />
+    <EmbeddedResource Include="src\Kit\kit.i18n_en.tsv" LogicalName="kit.i18n_en.tsv" />
+    <EmbeddedResource Include="src\res\helper.dex" LogicalName="helper.dex" />
+    <None Include="tools\bin\*;tools\NOTICE.txt" CopyToOutputDirectory="PreserveNewest" Link="tools\%(Filename)%(Extension)" />
+    <None Include="tools\licenses\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

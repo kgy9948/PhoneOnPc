@@ -1,0 +1,20 @@
+PhoneOnPc bundles the official, unmodified scrcpy 5.2 release for Windows (64-bit)
+https://github.com/Genymobile/scrcpy/releases/tag/v5.2
+  scrcpy-win64-v5.2.zip   SHA-256 f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa
+
+Files and licences (full texts are in the "licenses" folder):
+  scrcpy.exe, scrcpy-server, *.png      Apache License 2.0   Copyright (C) 2018 Genymobile, (C) 2018-2026 Romain Vimont
+  adb.exe, AdbWinApi.dll, AdbWinUsbApi.dll   Android SDK Platform-Tools 37.0.4, The Android Open Source Project
+                                        (Apache License 2.0 and others, see platform-tools-NOTICE.txt)
+  SDL3.dll 3.4.22                       zlib License
+  avcodec/avformat/avutil/swresample    FFmpeg 9.1, LGPL 2.1 or later   source: https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+                                        (includes dav1d 1.5.5, BSD 2-Clause)
+  libusb-1.0.dll 1.0.30                 LGPL 2.1 or later    source: https://github.com/libusb/libusb/releases/tag/v1.0.30
+  QRCoder.dll 1.6.0                     MIT License (QR codes)
+
+The FFmpeg and libusb libraries are separate DLL files and can be replaced with your own builds.
+Their sources are also in PhoneOnPc-<version>-LGPL-sources.zip of each release: https://github.com/kgy9948/PhoneOnPc/releases
+Build scripts for all of them: https://github.com/Genymobile/scrcpy/tree/v5.2/app/deps
+
+PhoneOnPc itself: MIT License, Copyright (c) 2026 kgy9948, https://github.com/kgy9948/PhoneOnPc
+PhoneOnPc is an independent project. It is not affiliated with Genymobile, Google or the scrcpy authors.

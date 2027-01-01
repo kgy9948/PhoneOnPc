@@ -1,0 +1,1096 @@
+# PhoneOnPc English (key = Korean source string)
+mkdir <폴더>	mkdir <folder>
+launch <패키지>	launch <package>
+stop <패키지>	stop <package>
+clear <패키지>	clear <package>
+{0} 의 데이터를 모두 지울까요?	Delete all data of {0}?
+ <패키지>	 <package>
+text <글자>	text <text>
+key <이름>	key <name>
+모르는 단추 이름입니다.	Unknown button name.
+open <주소>	open <address>
+알 수 없는 명령: {0}	Unknown command: {0}
+쓰는 법	Usage
+멈췄습니다.	Stopped.
+기기 연결이 끊겼습니다.	The connection to the device was lost.
+숫자가 아닙니다: {0}	Not a number: {0}
+'{0}' 에 맞는 기기가 여러 대입니다. 일련번호를 끝까지 쓰세요.	More than one device matches '{0}'. Type the full serial number.
+기기를 찾지 못했습니다: {0}	Device not found: {0}
+연결된 기기가 없습니다.	No device is connected.
+기기가 여러 대입니다. -s 로 고르세요:	There are several devices. Choose one with -s:
+이름	Name
+상태	Status
+연결	Connect
+배터리	Battery
+일련번호	Serial number
+{0} 연결됨	{0} connected
+연결할 기기를 찾지 못했습니다. PhoneOnPc connect <주소> 로 직접 연결하세요.	No device to connect to was found. Connect directly with PhoneOnPc connect <address>.
+connect <IP[:포트]>	connect <IP[:port]>
+disconnect <IP[:포트]>	disconnect <IP[:port]>
+휴대폰 › 개발자 옵션 › 무선 디버깅 › 'QR 코드로 기기 페어링' 으로 비추세요. (Ctrl+C 로 그만두기)	On the phone open Developer options › Wireless debugging › 'Pair device with QR code' and scan this. (Ctrl+C to stop)
+pair <IP:포트> <6자리 코드>  |  pair qr	pair <IP:port> <6-digit code>  |  pair qr
+페어링 코드	Pairing code
+짝지었습니다. 이제 PhoneOnPc connect 로 연결하세요.	Paired. Now connect with PhoneOnPc connect.
+이미 무선으로 연결되어 있습니다.	Already connected wirelessly.
+{0} 로 연결했습니다. 이제 케이블을 뽑아도 됩니다.	Connected to {0}. You can unplug the cable now.
+무선 디버깅을 켠 기기가 보이지 않습니다.	No device with wireless debugging turned on is visible.
+주소	Address
+짝짓기를 기다리는 기기	Devices waiting to be paired
+연결할 수 있음	Ready to connect
+없는 설정: {0}	No such setting: {0}
+녹화를 저장했습니다: {0}	Recording saved: {0}
+{0}개, {1}	{0} items, {1}
+push <PC 파일…> [기기 폴더]	push <PC file…> [device folder]
+pull <기기 파일…> [PC 폴더]	pull <device file…> [PC folder]
+rm <기기 파일…>	rm <device file…>
+{0} 에서 {1}개를 지울까요?	Delete {1} items from {0}?
+휴지통이 없어 되돌릴 수 없습니다.	There is no recycle bin, so this can't be undone.
+파일이 없습니다: {0}	File not found: {0}
+앱 {0}개를 설치했습니다.	Installed {0} apps.
+uninstall <패키지> [--keep]	uninstall <package> [--keep]
+{0} 에서 {1} 을(를) 제거할까요?	Uninstall {1} from {0}?
+패키지	Package
+extract <패키지> [폴더]	extract <package> [folder]
+설치되지 않은 앱: {0}	App not installed: {0}
+지금 돌고 있지 않은 앱입니다: {0}	This app is not running now: {0}
+ remove <포트>	 remove <port>
+forward <PC 포트> <기기 포트>	forward <PC port> <device port>
+reverse <기기 포트> <PC 포트>	reverse <device port> <PC port>
+{0} 을(를) 다시 시작할까요?	Restart {0}?
+기기가 기록을 모으는 중	The device is collecting its records
+backup <PC 폴더> [--no-apps] [--no-files]	backup <PC folder> [--no-apps] [--no-files]
+restore <백업 폴더> [--no-apps] [--no-files]	restore <backup folder> [--no-apps] [--no-files]
+이 폴더는 PhoneOnPc 백업이 아닙니다.	This folder is not an PhoneOnPc backup.
+{0} 에 백업을 넣을까요? 이름이 같은 파일은 백업의 것으로 바뀝니다.	Restore the backup to {0}? Files with the same name are replaced by those in the backup.
+앱 {0}개, 파일 {1}개	{0} apps, {1} files
+run <매크로 이름 · 파일> [--all]	run <macro name or file> [--all]
+없는 매크로: {0}	No such macro: {0}
+ADB 를 쓰는 다른 프로그램의 기기 연결도 끊깁니다. 계속할까요?	Other programs that use ADB will lose their device connections too. Continue?
+ADB 서버가 꺼져 있습니다.	The ADB server is off.
+ADB 서버가 켜져 있습니다 (버전 {0}, 포트 {1}).	The ADB server is running (version {0}, port {1}).
+연결된 기기	Connected devices
+무선으로 연결 (주소를 빼면 기억한 기기 · 주변 기기)	Connect wirelessly (without an address: remembered and nearby devices)
+무선 디버깅 짝짓기 (Android 11+)	Pair for wireless debugging (Android 11+)
+USB 로 꽂힌 기기를 무선으로	Switch a USB device to wireless
+끊기 · 주변에서 찾기	Disconnect · find nearby
+화면 보기 · 조작	View and control the screen
+미리 정한 설정 목록	List of presets
+화면 녹화	Record the screen
+캡처 · 화면 요소 목록	Capture · list screen elements
+누르기 · 밀기 · 글자 · 단추	Tap · swipe · text · buttons
+주소 열기 · 클립보드 읽기 / 쓰기	Open an address · read / write the clipboard
+파일	Files
+목록 · 올리기 · 받기 (폴더는 통째로)	List · upload · download (folders as a whole)
+지우기 · 폴더 만들기	Delete · create folders
+앱 목록	App list
+설치 (apk · xapk · apkm · apks)	Install (apk · xapk · apkm · apks)
+제거 · APK 꺼내기	Uninstall · extract APK
+열기 · 멈추기 · 데이터 지우기 · 켜기 · 끄기	Open · stop · clear data · enable · disable
+기기	Devices
+기기 정보 · 설정값	Device info · settings
+셸 (명령이 없으면 대화형)	Shell (interactive without a command)
+로그	Log
+CPU · 메모리 · 네트워크 · 온도 · FPS	CPU · memory · network · temperature · FPS
+포트 넘기기	Port forwarding
+다시 시작	Restart
+백업 · 되돌리기 · 버그 리포트	Back up · restore · bug report
+매크로	Macros
+ADB 서버	ADB server
+공통 옵션	Common options
+일련번호 · 이름	Serial number · name
+묻지 않고 진행	Go ahead without asking
+처음 설정	First-time setup
+건너뛰기	Skip
+이전	Back
+다음	Next
+처음 설정 적용 실패: 	Couldn't apply the first-time setup: 
+{0} / {1} 단계	Step {0} of {1}
+시작하기	Get started
+모양	Look
+테마와 언어를 고릅니다.	Choose the theme and language.
+기본은 '자동' — Windows 의 밝은 · 어두운 모드와 표시 언어를 따릅니다.	The default is 'Auto': it follows the light or dark mode and display language of Windows.
+준비 끝	All set
+설정에서 언제든 바꿀 수 있습니다.	You can change everything later in Settings.
+바꾼 것	Changed
+바꾼 것이 없습니다 — 지금까지의 설정 그대로 씁니다.	Nothing was changed. Your settings stay as they are.
+건너뛴 단계	Skipped steps
+설정 › '처음 설정 다시' 에서 이 안내를 다시 볼 수 있습니다.	You can see this guide again with Settings › 'First-time setup again'.
+창 열기 요청 실패: 	Couldn't ask to open the window: 
+무선 연결	Wireless
+고른 기기 다루기	Work on the selected device
+성능	Performance
+터미널	Terminal
+캡처 · 레이아웃	Capture · layout
+도구	Tools
+설정값	System settings
+한꺼번에	All at once
+여러 기기	Several devices
+휴대폰 홈	Phone home
+캡처	Capture
+화면 보기	View screen
+작업 실패: 	Task failed: 
+연결된 기기 없음	No device connected
+페이지 닫기: 	Closing page: 
+기기가 아직 준비되지 않았습니다	The device is not ready yet
+연결된 기기가 없습니다	No device is connected
+휴대폰의 USB 디버깅을 켜고 케이블을 꽂거나, 같은 Wi-Fi 에서 무선으로 연결하세요.	Turn on USB debugging on the phone and plug in the cable, or connect wirelessly on the same Wi-Fi.
+무선으로 연결	Connect wirelessly
+디버깅 켜는 방법	How to turn on debugging
+page:이름	page:name
+install:파일	install:file
+먼저 기기를 연결하세요.	Connect a device first.
+파일 {0}개를 {1} 의 Download 폴더에 넣을까요?	Put {0} files into the Download folder of {1}?
+넣기	Put them there
+화면을 녹화하는 중입니다. 녹화를 끝내면 업데이트할 수 있습니다.	The screen is being recorded. You can update after the recording is finished.
+녹화를 끝내고 닫을까요? 지금까지 찍은 것은 저장됩니다.	Finish the recording and close? What has been recorded so far is saved.
+끝내고 닫기	Finish and close
+계속 녹화	Keep recording
+Android 기기를 케이블이나 Wi-Fi 로 PC 에서 다루기	Control Android devices from your PC over cable or Wi-Fi
+설치하는 동안 열어 둔 휴대폰 화면 · 터미널이 닫힙니다. 녹화 중이면 녹화를 끝낸 뒤에 설치합니다. 짝짓기한 기기 · 저장한 명령 · 매크로는 그대로입니다.	Open phone screens and terminals close during the installation. If you are recording, it installs after the recording ends. Paired devices, saved commands and macros stay.
+휴대폰에서 디버깅 켜기	Turn on debugging on the phone
+휴대폰이 PC 의 명령을 받으려면 한 번 켜 두어야 합니다.	You turn it on once so that the phone accepts commands from the PC.
+켜는 방법	How to turn it on
+제조사	Maker
+디버깅은 휴대폰을 자유롭게 다룰 수 있는 권한입니다. 모르는 PC 를 허용하지 말고, 쓰지 않을 때는 꺼 두는 것이 안전합니다.	Debugging gives full control over the phone. Don't allow PCs you don't know, and turn it off when you don't need it.
+케이블과 무선 가운데 편한 것을 쓰면 됩니다. 나중에 바꿔도 됩니다.	Use cable or wireless, whichever suits you. You can change it later.
+케이블	Cable
+USB 케이블로 연결하고 휴대폰 화면의 'USB 디버깅을 허용할까요?' 에서 허용을 누르세요. 가장 빠르고 안정적입니다.	Connect a USB cable and press Allow on the phone's 'Allow USB debugging?' window. This is the fastest and most stable way.
+무선 (Android 11 이상)	Wireless (Android 11 or newer)
+같은 Wi-Fi 에서 '무선 연결' 메뉴의 QR 코드를 휴대폰으로 비추면 됩니다. 케이블이 필요 없습니다.	On the same Wi-Fi, scan the QR code of the 'Wireless' page with the phone. No cable needed.
+기억한 기기가 보이면 저절로 다시 연결	Reconnect remembered devices by itself when they appear
+저절로 다시 연결: 켜짐	Reconnect by itself: on
+저절로 다시 연결: 꺼짐	Reconnect by itself: off
+휴대폰 화면을 어디에 띄울지 정합니다.	Choose where phone screens are shown.
+보는 곳	Shown in
+도구 막대가 있는 창 (추천)	A window with a toolbar (recommended)
+PhoneOnPc 창 안에	Inside the PhoneOnPc window
+scrcpy 창 그대로	The plain scrcpy window
+캡처하면 클립보드에도 넣기	Also copy captures to the clipboard
+캡처는 '사진\\PhoneOnPc', 녹화는 '동영상\\PhoneOnPc' 폴더에 저장됩니다. 설정에서 바꿀 수 있습니다.	Captures are saved in 'Pictures\\PhoneOnPc' and recordings in 'Videos\\PhoneOnPc'. You can change this in Settings.
+이제	From now on
+휴대폰을 연결하면 '기기' 에 나타납니다. '화면 보기' 를 눌러 보세요.\nAPK 파일은 창에 끌어다 놓으면 설치됩니다.	When you connect a phone it appears under 'Devices'. Try 'View screen'.\nDrop APK files on the window to install them.
+뒤로	Back
+최근 앱	Recent apps
+메뉴	Menu
+전원	Power
+화면 켜기	Turn screen on
+화면 끄기	Turn screen off
+소리 크게	Volume up
+소리 작게	Volume down
+소리 끄기	Mute
+재생 · 멈춤	Play · pause
+다음 곡	Next track
+이전 곡	Previous track
+아래	Down
+왼쪽	Left
+오른쪽	Right
+확인 (방향 단추)	OK (arrow pad)
+카메라	Camera
+검색	Search
+밝게	Brighter
+어둡게	Dimmer
+기기의 클립보드에 넣지 못했습니다.	Couldn't put it on the device's clipboard.
+기기의 클립보드를 읽지 못했습니다.	Couldn't read the device's clipboard.
+화면이 계속 움직여 레이아웃을 읽지 못했습니다. 영상이나 애니메이션을 멈추고 다시 해 보세요.	The screen keeps moving, so its layout couldn't be read. Stop the video or animation and try again.
+이 화면의 레이아웃은 읽을 수 없습니다.	The layout of this screen can't be read.
+이 기기는 버그 리포트를 만들지 못했습니다.	This device couldn't create a bug report.
+화면 누르기	Tap the screen
+long X Y [밀리초]	long X Y [milliseconds]
+길게 누르기	Press and hold
+swipe X1 Y1 X2 Y2 [밀리초]	swipe X1 Y1 X2 Y2 [milliseconds]
+밀기	Swipe
+text 글자	text words
+글자 넣기 (한글도 됨)	Type text (any language)
+key 이름 또는 번호	key name or number
+단추 누르기 (HOME, BACK, POWER, ENTER …)	Press a button (HOME, BACK, POWER, ENTER …)
+초만큼 기다리기	Wait for that many seconds
+tap-text 글자	tap-text words
+화면에서 그 글자를 찾아 누르기	Find those words on the screen and tap them
+wait-text 글자 [초]	wait-text words [seconds]
+그 글자가 나올 때까지 기다리기	Wait until those words appear
+launch 패키지	launch package
+앱 열기	Open an app
+stop 패키지	stop package
+앱 멈추기	Stop an app
+open 주소	open address
+주소 · 링크 열기	Open an address or link
+shell 명령	shell command
+셸 명령 실행	Run a shell command
+install 파일	install file
+APK 설치	Install an APK
+push PC파일 기기폴더	push PC-file device-folder
+파일 올리기	Upload a file
+pull 기기파일 PC폴더	pull device-file PC-folder
+파일 받기	Download a file
+screenshot [파일]	screenshot [file]
+화면 저장	Save the screen
+repeat 횟수 … end	repeat count … end
+그 사이를 되풀이	Repeat what is between them
+설명 (실행하지 않음)	Comment (not executed)
+{0}번째 줄: {1}	Line {0}: {1}
+되풀이할 횟수를 1~100000 으로 쓰세요.	Enter how often to repeat, from 1 to 100000.
+repeat 없이 end 가 있습니다.	There is an end without a repeat.
+모르는 명령입니다.	Unknown command.
+좌표를 숫자로 쓰세요.	Enter the coordinates as numbers.
+기다릴 시간을 초로 쓰세요.	Enter the waiting time in seconds.
+파일과 폴더를 둘 다 쓰세요. 빈칸이 있으면 따옴표로 묶으세요.	Enter both the file and the folder. Put quotes around names with spaces.
+뒤에 쓸 내용이 빠졌습니다.	Something is missing after the command.
+repeat 를 닫는 end 가 없습니다.	The end that closes repeat is missing.
+되풀이 {0}/{1}	Repeat {0}/{1}
+명령이 {0} 으로 끝났습니다.	The command ended with {0}.
+화면에서 '{0}' 을(를) 찾지 못했습니다.	Couldn't find '{0}' on the screen.
+사진 · 영상 (DCIM)	Photos · videos (DCIM)
+그림 (Pictures)	Pictures
+다운로드	Downloads
+문서	Documents
+음악	Music
+녹음 (Recordings)	Recordings
+영상 (Movies)	Movies
+adb 서버를 켭니다: 	Starting the adb server: 
+앱 목록 도우미 실패: 	App list helper failed: 
+이 파일에는 설치할 APK 가 들어 있지 않습니다.	There is no APK to install in this file.
+묶음 푸는 중	Unpacking the bundle
+이 기기에 맞는 APK 가 없습니다.	No APK in it fits this device.
+마무리하는 중	Finishing up
+열 수 있는 화면이 없는 앱입니다.	This app has no screen to open.
+에뮬레이터	Emulator
+ADB 서버와 연결이 끊겨 다시 연결합니다.	The connection to the ADB server was lost. Connecting again.
+기기 정보 읽기 실패: 	Couldn't read device info: 
+기기가 아직 이 PC 를 허용하지 않았습니다. 기기 화면을 켜고 'USB 디버깅을 허용할까요?' 에서 허용을 누르세요.	The device hasn't allowed this PC yet. Turn on its screen and press Allow on 'Allow USB debugging?'.
+기기가 응답하지 않습니다(오프라인). 케이블을 다시 꽂거나 무선 디버깅을 껐다 켜세요.	The device doesn't respond (offline). Plug the cable in again or turn wireless debugging off and on.
+기기에서 허용을 기다리는 중입니다. 기기 화면을 확인하세요.	Waiting for permission on the device. Check its screen.
+ADB 서버에 연결하지 못했습니다. 설정 › ADB 에서 서버를 확인하세요.	Couldn't connect to the ADB server. Check the server in Settings › ADB.
+같이 들어 있어야 할 ADB 파일이 없습니다. 앱을 다시 설치하세요.	The bundled ADB files are missing. Install the app again.
+ADB 를 켜지 못했습니다. 백신이 막고 있는지 확인하세요.	Couldn't start ADB. Check whether your antivirus blocks it.
+기기가 연결을 받지 않습니다. 주소와 포트를 확인하세요. 무선 디버깅은 켤 때마다 포트가 바뀝니다.	The device refuses the connection. Check the address and port. The port of wireless debugging changes every time it is turned on.
+기기가 대답하지 않습니다. PC 와 기기가 같은 Wi-Fi 에 있는지, 주소가 맞는지 확인하세요.	The device doesn't answer. Check that the PC and the device are on the same Wi-Fi and that the address is right.
+기기까지 가는 길이 없습니다. PC 와 기기가 같은 Wi-Fi 에 있는지 확인하세요.	There is no route to the device. Check that the PC and the device are on the same Wi-Fi.
+시간이 지나도 대답이 없습니다.	No answer in time.
+연결하지 못했습니다. 같은 Wi-Fi 인지, 주소와 포트가 맞는지 확인하세요. Android 11 부터는 먼저 짝짓기가 필요할 수 있습니다.	Couldn't connect. Check that both are on the same Wi-Fi and that the address and port are right. From Android 11 you may have to pair first.
+기기가 이 PC 를 모릅니다. 기기 화면에서 허용을 누르거나, 무선 디버깅이면 먼저 짝짓기하세요.	The device doesn't know this PC. Press Allow on its screen, or pair first if you use wireless debugging.
+짝짓기 코드가 맞지 않습니다. 기기에 지금 보이는 6자리 코드를 넣으세요.	Wrong pairing code. Enter the 6 digits shown on the device right now.
+짝짓기 창에 연결하지 못했습니다. 기기의 짝짓기 창을 열어 둔 채로, 그 창에 보이는 주소와 포트를 넣으세요.	Couldn't reach the pairing window. Keep it open on the device and enter the address and port shown there.
+ADB 와 말이 통하지 않습니다. 짝짓기 창을 닫지 않았는지 확인하고 다시 해 보세요.	ADB answered in an unexpected way. Make sure the pairing window is still open and try again.
+명령이 정해진 시간 안에 끝나지 않았습니다.	The command didn't finish in time.
+권한이 없습니다. 이 위치는 루트가 아니면 볼 수 없습니다.	Permission denied. This place needs root.
+파일이나 폴더가 없습니다.	The file or folder doesn't exist.
+기기의 저장 공간이 모자랍니다.	The device is out of storage.
+읽기 전용 위치라 바꿀 수 없습니다.	This place is read-only.
+기기에 더 새 버전이 있습니다. '낮은 버전도 설치' 를 켜거나 먼저 제거하세요.	The device has a newer version. Turn on 'Allow older version' or uninstall it first.
+이미 설치된 앱과 서명이 다릅니다. 기존 앱을 제거해야 설치할 수 있습니다 (앱 데이터도 지워집니다).	The installed app has a different signature. Uninstall it first (its data is deleted too).
+이미 설치되어 있습니다. '이미 있으면 덮어쓰기' 를 켜세요.	It is already installed. Turn on 'Replace if installed'.
+이 기기의 CPU 에 맞지 않는 앱입니다.	This app doesn't support the device's CPU.
+이 앱은 더 새로운 Android 가 필요합니다.	This app needs a newer Android version.
+너무 오래된 Android 용으로 만든 앱이라 막혔습니다. '오래된 앱도 설치' 를 켜면 될 수 있습니다.	Blocked because the app was made for a very old Android version. 'Allow very old apps' may help.
+나뉜 APK 중 일부가 빠졌습니다. 같은 앱의 APK 를 모두 함께 고르세요.	Some split APKs are missing. Pick all APKs of the app together.
+기기가 USB 설치를 막았습니다. Xiaomi · Redmi 는 개발자 옵션에서 'USB를 통해 설치' 를 켜야 합니다.	The device blocked USB installs. On Xiaomi and Redmi turn on 'Install via USB' in Developer options.
+Play 프로텍트가 설치를 막았습니다. 기기 화면을 확인하세요.	Play Protect blocked the install. Check the device's screen.
+시험용으로 만든 앱입니다. '시험용 앱도 설치' 를 켜세요.	This app was built for testing. Turn on 'Allow test apps'.
+설치가 취소되었습니다.	The install was cancelled.
+서명이 없는 APK 라 설치할 수 없습니다.	The APK isn't signed, so it can't be installed.
+APK 파일이 망가졌거나 이 Android 에서 읽을 수 없습니다.	The APK is damaged or can't be read by this Android version.
+기기 관리자 앱이라 제거할 수 없습니다. 먼저 기기 설정에서 기기 관리자를 해제하세요.	This is a device admin app. Turn off its admin right in the device's settings first.
+기기가 제거를 거절했습니다. 시스템 앱은 '사용 안 함' 으로 바꿀 수 있습니다.	The device refused to uninstall it. System apps can be disabled instead.
+화면을 찍지 못했습니다. 보호된 화면(은행 앱 등)은 찍을 수 없습니다.	Couldn't take the screenshot. Protected screens such as banking apps can't be captured.
+기기가 입력을 막았습니다. Xiaomi · Redmi 는 개발자 옵션에서 'USB 디버깅(보안 설정)' 을 켜야 합니다.	The device blocked the input. On Xiaomi and Redmi turn on 'USB debugging (Security settings)' in Developer options.
+알 수 없는 오류	Unknown error
+연결됨	Connected
+허용 대기	Needs permission
+기기 화면을 켜고 'USB 디버깅을 허용할까요?' 에서 '이 컴퓨터에서 항상 허용' 을 체크하고 허용을 누르세요. 창이 안 보이면 케이블을 뽑았다 다시 꽂으세요. 그래도 안 나오면 개발자 옵션의 'USB 디버깅 권한 승인 취소' 를 누른 뒤 다시 꽂으세요.	Turn on the device's screen, tick 'Always allow from this computer' on 'Allow USB debugging?' and press Allow. If the window doesn't appear, unplug the cable and plug it in again. If that doesn't help, press 'Revoke USB debugging authorizations' in Developer options and plug it in again.
+확인 중	Checking
+기기와 열쇠를 주고받는 중입니다. 잠시 기다리세요.	Exchanging keys with the device. One moment.
+연결 중	Connecting
+기기와 연결하는 중입니다.	Connecting to the device.
+응답 없음	No response
+기기가 잠들었거나 연결이 끊겼습니다. 화면을 켜고 '다시 연결' 을 누르세요. 케이블이면 다시 꽂고, 무선이면 무선 디버깅을 껐다 켜세요.	The device is asleep or the connection was lost. Turn on its screen and press 'Reconnect'. With a cable, plug it in again; with wireless, turn wireless debugging off and on.
+부트로더	Bootloader
+부트로더(Fastboot) 상태입니다. '다시 시작' 으로 일반 화면으로 돌아갈 수 있습니다.	The device is in the bootloader (Fastboot). Use 'Restart' to go back to the normal screen.
+복구 모드	Recovery
+복구 모드입니다. 파일과 셸 일부만 쓸 수 있습니다.	The device is in recovery. Only files and part of the shell work.
+사이드로드	Sideload
+복구 모드에서 업데이트 파일을 기다리는 중입니다.	Recovery is waiting for an update file.
+권한 없음	No access
+이 PC 에서 USB 기기를 열 권한이 없습니다.	This PC has no permission to open the USB device.
+삼성 갤럭시	Samsung Galaxy
+설정 › 휴대전화 정보 › 소프트웨어 정보	Settings › About phone › Software information
+'빌드번호' 를 7번 누르고 잠금 비밀번호 입력	Tap 'Build number' 7 times and enter your screen lock
+설정 맨 아래 '개발자 옵션' › 'USB 디버깅' 켜기	At the bottom of Settings: 'Developer options' › turn on 'USB debugging'
+무선은 같은 화면의 '무선 디버깅' 켜기	For wireless, turn on 'Wireless debugging' on the same page
+켤 수 없으면 설정 › 보안 및 개인정보 보호 › '보안 위험 자동 차단' 을 끄세요 (One UI 6.1 이상에서 켜져 있으면 USB 명령을 막습니다).	If you can't turn it on, switch off Settings › Security and privacy › 'Auto Blocker' (on One UI 6.1 or newer it blocks USB commands).
+설정 › 휴대폰 정보	Settings › About phone
+'OS 버전'(MIUI 버전) 을 7번 누르기	Tap 'OS version' (MIUI version) 7 times
+설정 › 추가 설정 › 개발자 옵션 › 'USB 디버깅' 켜기	Settings › Additional settings › Developer options › turn on 'USB debugging'
+'USB를 통해 설치' 와 'USB 디버깅(보안 설정)' 도 켜기	Also turn on 'Install via USB' and 'USB debugging (Security settings)'
+마지막 두 항목을 켜야 앱 설치와 화면 조작이 됩니다. Mi 계정 로그인과 SIM 이 필요할 수 있습니다.	The last two are needed to install apps and control the screen. They may require a Mi account and a SIM.
+설정 › 휴대전화 정보	Settings › About phone
+맨 아래 '빌드 번호' 를 7번 누르기	Tap 'Build number' at the bottom 7 times
+설정 › 시스템 › 개발자 옵션 › 'USB 디버깅' 켜기	Settings › System › Developer options › turn on 'USB debugging'
+Lenovo · 레노버 탭	Lenovo · Lenovo Tab
+설정 › 태블릿 정보 (또는 휴대전화 정보)	Settings › About tablet (or phone)
+'빌드 번호' 또는 'ZUI 버전' 을 7번 누르기	Tap 'Build number' or 'ZUI version' 7 times
+설정 › 시스템 (일반 설정) › 개발자 옵션 › 'USB 디버깅' 켜기	Settings › System (General settings) › Developer options › turn on 'USB debugging'
+ZUI 는 화면을 끄면 무선 연결이 끊길 수 있습니다. 개발자 옵션의 '충전 중 화면 켜 두기' 를 켜 두세요.	ZUI may drop the wireless connection when the screen turns off. Turn on 'Stay awake' in Developer options.
+'빌드 번호' 를 7번 누르기	Tap 'Build number' 7 times
+설정 › 기기 정보 › 버전	Settings › About device › Version
+설정 › 추가 설정 (시스템 설정) › 개발자 옵션 › 'USB 디버깅' 켜기	Settings › Additional (System) settings › Developer options › turn on 'USB debugging'
+설치나 조작이 막히면 개발자 옵션의 '권한 모니터링 사용 안 함' 을 켜세요.	If installing or control is blocked, turn on 'Disable permission monitoring' in Developer options.
+설정 › 시스템 관리 › 기기 정보 › 버전 정보	Settings › System › About phone › Version information
+'소프트웨어 버전' 을 7번 누르기	Tap 'Software version' 7 times
+설정 › 시스템 관리 › 개발자 옵션 › 'USB 디버깅' 켜기	Settings › System › Developer options › turn on 'USB debugging'
+설정 › 시스템 및 업데이트 › 개발자 옵션 › 'USB 디버깅' 켜기	Settings › System & updates › Developer options › turn on 'USB debugging'
+'충전 전용 모드에서 ADB 디버깅 허용' 도 켜면 끊기지 않습니다.	Also turn on 'Allow ADB debugging in charge only mode' to avoid drops.
+설정 › 기기 정보	Settings › About device
+설정 › 시스템 › 정보	Settings › System › About
+'Android TV OS 빌드' 를 7번 누르기	Tap 'Android TV OS build' 7 times
+설정 › 시스템 › 개발자 옵션 › 'USB 디버깅' (또는 '네트워크 디버깅') 켜기	Settings › System › Developer options › turn on 'USB debugging' (or 'Network debugging')
+TV 는 보통 '주소로 연결' 에 IP:5555 를 넣어 연결합니다.	TVs are usually connected with 'Connect by address' and IP:5555.
+그 밖의 기기	Other devices
+설정에서 '빌드 번호' 를 찾아 7번 누르기 (설정 검색에 '빌드' 입력)	Find 'Build number' in Settings and tap it 7 times (search for 'build')
+설정에서 '개발자 옵션' 을 찾아 'USB 디버깅' 켜기	Find 'Developer options' in Settings and turn on 'USB debugging'
+케이블로 연결하고 기기 화면에서 '허용' 누르기	Connect the cable and press 'Allow' on the device
+OTG 는 USB 케이블로 연결한 기기에서만 됩니다.	OTG only works with a device connected by USB cable.
+영상과 소리를 모두 껐습니다. 하나는 켜세요.	Both picture and sound are off. Turn on at least one.
+카메라 미러링은 Android 12 이상에서 됩니다.	Camera mirroring needs Android 12 or newer.
+새 화면은 Android 10 이상에서 됩니다.	A new display needs Android 10 or newer.
+새 화면 크기는 1920x1080 또는 1920x1080/240 처럼 넣으세요.	Enter the size of the new display like 1920x1080 or 1920x1080/240.
+잘라 내기는 너비:높이:X:Y 처럼 넣으세요.	Enter the crop as width:height:X:Y.
+기기에서도 소리 내기는 Android 13 이상에서 됩니다.	Playing sound on the device as well needs Android 13 or newer.
+창 없이 하려면 녹화를 켜세요.	Turn on recording to run without a window.
+원래 화질 그대로, 소리와 조작까지	Original quality with sound and control
+게임	Games
+높은 주사율 · 낮은 지연, 게임패드	High refresh rate, low delay, gamepad
+느린 Wi-Fi	Slow Wi-Fi
+작은 화면과 적은 데이터로 끊김 줄이기	Smaller picture and less data for fewer stutters
+선명하게	Sharp
+H.265 고화질 (최근 기기)	H.265 high quality (recent devices)
+발표	Presentation
+터치 표시, 화면 안 꺼짐, 항상 위	Shows touches, stays awake, always on top
+기기 화면 끄고	Device screen off
+휴대폰 화면은 끄고 PC 에서만 보기	Turns the phone's screen off and shows it only on the PC
+PC 처럼 (새 화면)	Like a PC (new display)
+휴대폰 화면과 따로 큰 화면을 하나 더	One more large display, separate from the phone's screen
+휴대폰 카메라를 PC 화면에 (Android 12+)	The phone's camera on the PC screen (Android 12+)
+소리만	Sound only
+영상 없이 소리만 PC 로 (Android 11+)	Only sound to the PC, no picture (Android 11+)
+보기만	View only
+조작 없이 보기	Look without control
+디버깅 없이 PC 키보드 · 마우스를 휴대폰에 (USB)	Use the PC's keyboard and mouse on the phone without debugging (USB)
+내가 저장한 설정	My saved settings
+같이 들어 있어야 할 scrcpy 파일이 없습니다. 앱을 다시 설치하세요.	The bundled scrcpy files are missing. Install the app again.
+다른 버전의 ADB 서버가 켜져 있어 미러링을 시작하면 그 서버가 꺼집니다. 설정 › ADB 에서 먼저 바꿔 주세요.	An ADB server of another version is running and would be stopped by mirroring. Switch it first in Settings › ADB.
+이 기기에서는 소리를 가져올 수 없습니다 (Android 11 이상 필요). 소리를 끄고 다시 해 보세요.	Sound can't be captured on this device (needs Android 11 or newer). Turn the sound off and try again.
+미러링이 바로 끝났습니다. 기기 화면이 켜져 있는지 확인하세요.	Mirroring ended right away. Check that the device's screen is on.
+과열	Overheated
+수명 다함	Worn out
+과전압	Over voltage
+저온	Cold
+adb 사본을 만들지 못함: 	Couldn't make a copy of adb: 
+다시 연결함	Reconnected
+기기가 Wi-Fi 에 연결되어 있지 않습니다. 먼저 PC 와 같은 Wi-Fi 에 연결하세요.	The device is not on Wi-Fi. Connect it to the same Wi-Fi as the PC first.
+기기를 무선 모드로 바꾸는 중	Switching the device to wireless mode
+연결하는 중	Connecting
+{0} 에 연결하지 못했습니다. PC 와 기기가 같은 Wi-Fi 에 있는지 확인하세요.	Couldn't connect to {0}. Check that the PC and the device are on the same Wi-Fi.
+기기에서 QR 코드를 읽기를 기다리는 중	Waiting for the device to scan the QR code
+짝짓는 중	Pairing
+짝지었습니다. 연결하는 중	Paired. Connecting
+짝짓기는 됐지만 연결 주소를 찾지 못했습니다. 기기의 무선 디버깅 화면에 보이는 'IP 주소 및 포트' 를 '주소로 연결' 에 넣으세요.	Paired, but the connection address wasn't found. Enter the 'IP address & port' shown on the device's Wireless debugging page under 'Connect by address'.
+거실 TV	Living room TV
+여행 사진	Travel photos
+업무	Work
+바다.jpg	sea.jpg
+생일.mp4	birthday.mp4
+회의 메모.txt	meeting notes.txt
+일정표.pdf	schedule.pdf
+노래.flac	song.flac
+가계부	Budget
+날씨	Weather
+노트	Notes
+라디오	Radio
+버스	Bus
+사전	Dictionary
+운동 기록	Workout log
+지도	Maps
+체스	Chess
+타이머	Timer
+지도를 열고 검색한 뒤 화면 저장	Open the map, search and save the screen
+서울역	Central Station
+끝까지 실행했습니다.	Ran to the end.
+장보기	Shopping
+우유, 달걀, 대파, 두부	Milk, eggs, leeks, tofu
+여행 계획	Travel plan
+첫날: 바닷가 산책, 시장 구경	Day one: walk on the beach, visit the market
+읽을 책	Books to read
+금요일까지 도서관에서 세 권	Three from the library by Friday
+수리 예약	Repair appointment
+주방 수도, 화요일 3시 이후	Kitchen tap, Tuesday after 3 pm
+새 노트	New note
+설치한 앱	Installed apps
+꺼 둔 앱	Disabled apps
+모두	All
+이름 · 패키지로 찾기	Search by name or package
+설치…	Install…
+목록 다시 읽기	Reload the list
+앱 목록을 읽는 중…	Reading the app list…
+{0}개 고름	{0} selected
+앱 {0}개	{0} apps
+APK 파일을 이 창에 끌어다 놓으면 설치됩니다	Drop APK files on this window to install them
+앱을 고르면 할 수 있는 일이 여기에 나옵니다.	Pick an app to see what you can do with it.
+나뉜 APK {0}개	{0} split APKs
+대상 Android API {0} · 최소 {1}	Target Android API {0} · minimum {1}
+설치한 곳	Installed by
+기기에서 열기	Open on the device
+새 화면에서 열기	Open in a new display
+멈추기	Stop
+APK 꺼내기…	Extract APK…
+권한…	Permissions…
+사용 안 함	Disable
+다시 사용	Enable
+데이터 지우기…	Clear data…
+제거…	Uninstall…
+앱 정보 화면 열기	Open the app info page
+기기에서 열었습니다.	Opened on the device.
+자세한 정보	Details
+로그에서 이 앱만 보기	Show only this app in the log
+패키지 이름 복사	Copy package name
+복사했습니다.	Copied.
+제거 (데이터는 남기기)…	Uninstall (keep data)…
+{0} 을(를) 열었습니다.	Opened {0}.
+{0} — 앱 {1}개	{0}: {1} apps
+시스템 앱을 끄면 기기의 일부 기능이 멈출 수 있습니다. 여기서 언제든 다시 켤 수 있습니다.	Disabling a system app may stop some functions of the device. You can enable it here again at any time.
+앱이 숨겨지고 돌지 않습니다. 데이터는 그대로이고 언제든 다시 켤 수 있습니다.	The app is hidden and doesn't run. Its data stays, and you can enable it again at any time.
+다시 켰습니다.	Enabled again.
+껐습니다.	Disabled.
+데이터 지우기	Clear data
+앱의 로그인 정보 · 설정 · 저장한 내용이 모두 지워집니다. 되돌릴 수 없습니다.	The app's sign-in, settings and saved content are all deleted. This can't be undone.
+데이터를 지웠습니다.	Data cleared.
+제거	Uninstall
+시스템 앱은 이 사용자에게서만 제거됩니다. 필요한 앱을 지우면 기기가 제대로 켜지지 않을 수도 있습니다. 확실하지 않으면 '사용 안 함' 을 쓰세요.	System apps are removed for this user only. Without an app it needs, the device may not start properly. If you are not sure, use 'Disable'.
+앱을 제거하고 데이터는 남깁니다. 같은 서명의 앱을 다시 설치하면 이어서 쓸 수 있습니다.	Uninstalls the app and keeps its data. Install an app with the same signature again to continue.
+앱과 앱의 데이터가 함께 지워집니다. 되돌릴 수 없습니다.	The app and its data are deleted. This can't be undone.
+제거했습니다.	Uninstalled.
+APK 를 저장할 폴더	Folder for the APK
+APK 꺼내는 중	Extracting APK
+APK {0}개를 저장했습니다.	Saved {0} APKs.
+켜고 끌 수 있는 권한이 없는 앱입니다.	This app has no permissions that can be switched.
+켜고 끌 권한을 고르고 '적용' 을 누르세요.	Choose the permissions to switch and press 'Apply'.
+설치할 때 정해지는 권한	Permissions fixed at installation
+권한을 바꿨습니다.	Permissions changed.
+마이크	Microphone
+정확한 위치	Precise location
+대략적인 위치	Approximate location
+뒤에서도 위치	Location in the background
+연락처 읽기	Read contacts
+연락처 쓰기	Write contacts
+계정 보기	See accounts
+캘린더 읽기	Read calendar
+캘린더 쓰기	Write calendar
+문자 읽기	Read messages
+문자 보내기	Send messages
+문자 받기	Receive messages
+통화 기록 읽기	Read call history
+전화 걸기	Make calls
+휴대전화 상태	Phone status
+전화번호 읽기	Read phone numbers
+알림	Notifications
+저장소 읽기	Read storage
+저장소 쓰기	Write storage
+영상	Video
+음악 · 소리	Music · audio
+고른 사진만	Selected photos only
+사진 속 위치	Location in photos
+블루투스 연결	Bluetooth connection
+블루투스 찾기	Find Bluetooth devices
+블루투스 알리기	Advertise over Bluetooth
+주변 Wi-Fi 기기	Nearby Wi-Fi devices
+신체 활동	Physical activity
+신체 센서	Body sensors
+설치할 앱	Apps to install
+Android 앱	Android apps
+앱 설치	Install app
+ 에 설치합니다.	: the apps are installed here.
+믿을 수 있는 곳에서 받은 파일만 설치하세요.	Install only files from sources you trust.
+모두 한 앱의 조각(나뉜 APK)입니다	All are parts of one app (split APKs)
+낮은 버전도 설치	Allow older version
+권한을 모두 허용한 채로 설치	Install with all permissions granted
+시험용 앱도 설치	Allow test apps
+오래된 앱도 설치 (Android 14+)	Allow very old apps (Android 14+)
+앱 설치 중	Installing app
+기기가 설치하는 중	The device is installing it
+파일이 망가졌습니다.	The file is damaged.
+{0}개는 설치했습니다.	{0} were installed.
+설치하지 못한 앱	Apps that couldn't be installed
+앱 고르기	Pick an app
+기기를 하나 이상 고르세요.	Pick at least one device.
+앱 설치…	Install apps…
+파일 보내기…	Send files…
+Download 폴더에 {0}개를 넣었습니다.	Put {0} items into the Download folder.
+다시 시작…	Restart…
+기기 {0}대를 다시 시작할까요?	Restart {0} devices?
+다시 시작하라고 보냈습니다.	Told them to restart.
+모든 기기에서 실행할 셸 명령 (예: getprop ro.product.model)	Shell command to run on all devices (e.g. getprop ro.product.model)
+끝난 값 {0}	Exit code {0}
+실행	Run
+앞에 시킨 일이 아직 끝나지 않았습니다. '멈추기' 로 멈출 수 있습니다.	The previous job isn't finished yet. You can stop it with 'Stop'.
+모두 끝났습니다.	All done.
+출근 준비	Getting ready for work
+시험 화면 돌기	Run through the test screens
+휴대폰에서 할 일을 한 줄에 하나씩 적으세요	Write what the phone should do, one step per line
+저장한 매크로 없음	No saved macros
+매크로 이름	Macro name
+저장했습니다.	Saved.
+새로	New
+저장…	Save…
+매크로 '{0}' 을(를) 지울까요?	Delete macro '{0}'?
+화면을 눌러 기록	Record by tapping the screen
+실행할 명령이 없습니다.	There are no commands to run.
+모든 기기에서	On all devices
+기기 {0}대를 쓸 수 있습니다.	{0} devices are ready.
+기기 {0}대 가운데 {1}대를 쓸 수 있습니다.	{1} of {0} devices are ready.
+둘 중 편한 방법으로 연결하세요	Connect in whichever way suits you
+케이블: 휴대폰에서 USB 디버깅을 켜고 케이블로 연결한 뒤, 휴대폰 화면에 뜨는 창에서 '허용' 을 누르세요.	Cable: turn on USB debugging on the phone, connect the cable and press 'Allow' in the window on the phone.
+무선: Android 11 이상이면 케이블 없이 QR 코드로 연결할 수 있습니다. PC 와 휴대폰이 같은 Wi-Fi 에 있어야 합니다.	Wireless: with Android 11 or newer you can connect with a QR code, without a cable. The PC and the phone must be on the same Wi-Fi.
+다른 기기 연결	Connect another device
+응답 없는 기기 다시 연결	Reconnect devices that don't respond
+다시 연결하고 있습니다.	Reconnecting.
+다른 버전의 ADB 가 켜져 있습니다	Another version of ADB is running
+다른 프로그램이 켠 ADB 서버(버전 {0})가 돌고 있습니다. 기기 관리는 그대로 할 수 있지만, 화면 보기를 쓰려면 PhoneOnPc 의 서버({1})로 바꿔야 합니다. 바꾸는 순간 그 프로그램의 기기 연결이 한 번 끊깁니다.	An ADB server started by another program (version {0}) is running. You can manage devices as they are, but to view screens you have to switch to PhoneOnPc's server ({1}). The other program loses its device connection once when you switch.
+PhoneOnPc 의 서버로 바꾸기	Switch to PhoneOnPc's server
+ADB 서버를 껐다가 새로 켤까요?\n\n지금 ADB 를 쓰고 있는 다른 프로그램(Android Studio 등)의 기기 연결이 한 번 끊깁니다.	Stop the ADB server and start it again?\n\nOther programs that use ADB now (Android Studio and so on) lose their device connections once.
+다시 켜기	Start again
+ADB 서버를 다시 켰습니다.	The ADB server was started again.
+다시 연결	Reconnect
+연결 끊기	Disconnect
+일반 화면으로 다시 시작	Restart to the normal screen
+기기 정보를 읽는 중…	Reading device info…
+충전 중	Charging
+저장 공간 {0} 남음	{0} free
+같은 기기가 {0} 로도 연결되어 있습니다.	The same device is also connected as {0}.
+무선으로 바꾸기	Switch to wireless
+더보기	More
+이름 바꾸기…	Rename…
+기기 정보	Device info
+일련번호 복사	Copy serial number
+끄기…	Turn off…
+이 기기를 부를 이름 (비우면 모델 이름)	Name for this device (empty = model name)
+{0} 을(를) 무선으로 바꿀까요?	Switch {0} to wireless?
+기기의 ADB 가 다시 켜지면서 5555 번 포트로 무선 연결을 받습니다. 연결되면 케이블을 뽑아도 됩니다. 기기를 다시 시작하면 원래대로(USB 만) 돌아갑니다.\n\n같은 Wi-Fi 의 다른 사람이 연결을 시도하면 기기 화면에 허용 창이 뜹니다. 모르는 요청은 거절하세요. 이 방식은 암호화되지 않으니 집처럼 믿을 수 있는 Wi-Fi 에서만 쓰고, 다 쓰면 '더보기 › 무선 받기 끄기' 로 닫으세요. Android 11 이상이면 '무선 연결' 의 QR 방식이 더 안전합니다.	The device's ADB restarts and accepts wireless connections on port 5555. Once connected, you can unplug the cable. Restarting the device sets it back to USB only.\n\nIf someone else on the same Wi-Fi tries to connect, the device asks you first. Refuse requests you don't know. This kind of connection is not encrypted: use it only on a Wi-Fi you trust, such as at home, and close it afterwards with 'More › Stop accepting wireless'. On Android 11 or newer, the QR code under 'Wireless' is safer.
+바꾸기	Switch
+복구 모드로 다시 시작	Restart to recovery
+부트로더로 다시 시작	Restart to the bootloader
+사이드로드로 다시 시작	Restart to sideload
+FastbootD 로 다시 시작	Restart to FastbootD
+열려 있는 앱이 닫히고 저장하지 않은 내용은 사라집니다.	Open apps are closed and unsaved work is lost.
+일반 화면이 아니라 관리용 화면으로 켜집니다. 돌아오려면 기기에서 '다시 시작(Reboot)' 을 고르세요. 여기서 메뉴를 잘못 고르면 데이터가 지워질 수 있습니다.	It starts to a maintenance screen instead of the normal one. To come back, choose 'Reboot' on the device. A wrong menu choice there can erase its data.
+{0} 을(를) 끌까요?	Turn {0} off?
+끄면 PC 에서 다시 켤 수 없습니다. 기기의 전원 단추를 눌러야 합니다.	The PC can't turn it on again. You have to press the device's power button.
+끄기	Turn off
+끄라고 보냈습니다.	Told it to turn off.
+PC 와 기기가 같은 Wi-Fi 에 있어야 합니다. 처음 한 번만 짝지으면 다음부터는 저절로 연결됩니다.	The PC and the device must be on the same Wi-Fi. Pair once; after that it connects by itself.
+QR 코드로 연결	Connect with a QR code
+Android 11 이상 · 가장 쉬운 방법	Android 11 or newer · the easiest way
+1.  휴대폰 설정 › 개발자 옵션 › '무선 디버깅' 을 켜고, 그 글자를 눌러 들어가기\n2.  'QR 코드로 기기 페어링' 누르기\n3.  왼쪽 QR 코드를 비추기	1.  Phone settings › Developer options › turn on 'Wireless debugging' and tap its name to open it\n2.  Tap 'Pair device with QR code'\n3.  Scan the QR code on the left
+개발자 옵션이 안 보여요	I can't find Developer options
+6자리 코드로 연결	Connect with a 6-digit code
+카메라가 없거나 QR 이 안 될 때 (Android 11 이상)	Without a camera or when QR doesn't work (Android 11 or newer)
+휴대폰의 '무선 디버깅' 화면에서 '페어링 코드로 기기 페어링' 을 누르면 나오는 주소와 코드를 넣으세요. 그 창을 닫지 마세요.	On the phone's 'Wireless debugging' page tap 'Pair device with pairing code' and enter the address and code it shows. Keep that window open.
+짝짓기	Pair
+IP 주소 및 포트	IP address & port
+휴대폰에 보이는 'IP 주소 및 포트' 를 그대로 넣으세요. 예: 192.168.0.10:37123	Enter the 'IP address & port' exactly as shown on the phone. Example: 192.168.0.10:37123
+페어링 코드는 숫자 6자리입니다.	The pairing code has 6 digits.
+연결했습니다.	Connected.
+주소로 연결	Connect by address
+이미 무선으로 바꾼 기기 · Android TV · 짝지은 기기	Devices already switched to wireless · Android TV · paired devices
+주소를 확인하세요. 예: 192.168.0.10 또는 192.168.0.10:5555	Check the address. Example: 192.168.0.10 or 192.168.0.10:5555
+포트를 빼면 5555	Without a port, 5555 is used
+기기가 보이지 않습니다. 기기의 무선 디버깅이 켜져 있는지 확인하세요.	The device isn't visible. Check that its wireless debugging is on.
+잊기	Forget
+주변에서 찾은 기기	Devices found nearby
+찾는 중…	Searching…
+코드 넣기	Enter code
+무선 디버깅을 켠 기기가 보이지 않습니다. 기기가 같은 Wi-Fi 에 있는지, VPN 이 켜져 있지 않은지 확인하세요.	No device with wireless debugging is visible. Check that it is on the same Wi-Fi and that no VPN is on.
+제조사마다 메뉴 이름이 조금씩 다릅니다.	Menu names differ a little between makers.
+케이블을 꽂고 화면의 'USB 디버깅을 허용할까요?' 에서 허용 누르기	Plug in the cable and press Allow on 'Allow USB debugging?'
+케이블을 꽂아도 PC 가 못 알아보면: 충전 전용 케이블이 아닌지 보고, 다른 USB 포트에 꽂고, 휴대폰의 USB 설정을 '파일 전송' 으로 바꿔 보세요. 그래도 안 되면 제조사의 USB 드라이버를 설치하세요.	If the PC doesn't recognize it: make sure the cable isn't charge-only, try another USB port, and set the phone's USB mode to 'File transfer'. If that doesn't help, install the maker's USB driver.
+내부 저장소	Internal storage
+사진 · 영상	Photos · videos
+앱 데이터	App data
+SD 카드 · USB	SD card · USB
+임시 폴더	Temporary folder
+맨 위 (/)	Top (/)
+위 폴더로	Up one folder
+새로 고침 (F5)	Refresh (F5)
+바로 가기	Shortcuts
+올리기	Upload
+받기	Download
+새 폴더	New folder
+숨은 파일	Hidden files
+바꾼 날	Modified
+종류	Type
+그림	Picture
+소리	Sound
+압축	Archive
+글	Text
+폴더가 아닙니다.	Not a folder.
+폴더	Folder
+숨은 파일 {0}개	{0} hidden files
+탐색기에서 끌어다 놓으면 올라가고, 여기서 탐색기로 끌면 받아집니다	Drop files from Explorer to upload them; drag from here to Explorer to download
+열기	Open
+PC 에서 열기	Open on the PC
+이 기기에 설치	Install on this device
+받기…	Download…
+잘라 내기	Cut
+복사	Copy
+붙여 넣기	Paste
+경로 복사	Copy path
+크기 재기	Measure size
+지우기…	Delete…
+새 폴더 이름	New folder name
+이름에 / 는 쓸 수 없습니다.	Names can't contain /.
+폴더를 만들었습니다.	Folder created.
+이름을 바꿀 파일 하나를 고르세요.	Select one file to rename.
+같은 이름이 이미 있습니다.	That name already exists.
+이름을 바꿨습니다.	Renamed.
+지울 파일을 고르세요.	Select files to delete.
+{0}개를 지웠습니다.	Deleted {0} items.
+{0}개를 잘라 냈습니다. 옮길 폴더에서 붙여 넣으세요.	Cut {0} items. Paste them in the folder to move them to.
+{0}개를 복사했습니다. 넣을 폴더에서 붙여 넣으세요.	Copied {0} items. Paste them in the target folder.
+옮겼습니다.	Moved.
+재는 중…	Measuring…
+모두 {0}	{0} in total
+기기에 올릴 파일	Files to upload to the device
+같은 이름이 {0}개 있습니다. 덮어쓸까요?	{0} items with the same name exist. Overwrite them?
+덮어쓰기	Overwrite
+{0} 에 올리는 중	Uploading to {0}
+{0}개를 올렸고 {1}개는 실패했습니다.	Uploaded {0}, {1} failed.
+{0}개를 올렸습니다 ({1})	Uploaded {0} items ({1})
+받을 파일을 고르세요.	Select files to download.
+받을 폴더	Download to folder
+{0} 에서 받는 중	Downloading from {0}
+{0}개를 받았고 {1}개는 실패했습니다.	Downloaded {0}, {1} failed.
+{0}개를 받았습니다: {1}	Downloaded {0} items: {1}
+PC 에서 프로그램을 실행할 수도 있는 종류라 바로 열지 않습니다. '받기' 로 저장한 뒤 확인하세요.	This kind of file might run a program on the PC, so it isn't opened directly. Save it with 'Download' and check it first.
+파일을 여는 중	Opening the file
+기기가 이 파일을 여는 방법을 모릅니다.	The device doesn't know how to open this file.
+{0} 을(를) {1} 에 설치할까요?	Install {0} on {1}?
+{0} 을(를) 설치했습니다.	{0} installed.
+끌어 놓기: 	Drag and drop: 
+파일을 고르면 여기에 보입니다	Select a file to see it here
+미리 보기가 없는 파일입니다	No preview for this file
+불러오는 중…	Loading…
+미리 볼 수 없는 파일입니다	This file can't be previewed
+디버그	Debug
+경고	Warning
+글자 · /정규식/ · -빼기	text · /regex/ · -exclude
+앱 패키지 이름	App package name
+앱…	App…
+멈춰 두기	Pause
+보이는 것 모두 복사	Copy everything shown
+화면 비우기	Clear view
+기기의 로그도 지우기	Also clear the device's log
+기기에 쌓인 로그를 지울까요? 되돌릴 수 없습니다.	Clear the log stored on the device? This can't be undone.
+앱이 멈춘 기록 (crash)	Crash records (crash)
+앱이 멈춘 기록	Crash records
+기록이 없습니다.	No records.
+시각	Time
+등급	Level
+태그	Tag
+내용	Text
+{0}줄 보임 · {1}줄 받음	{0} lines shown · {1} received
+맨 아래로 내리면 다시 따라갑니다	Scroll to the bottom to follow again
+줄 복사	Copy line
+이 태그만 보기	Show only this tag
+이 태그 빼기	Hide this tag
+이 프로세스만 보기	Show only this process
+글 파일	Text file
+{0}줄을 저장했습니다.	Saved {0} lines.
+기기 화면과 소리를 PC 로 가져와 마우스 · 키보드로 조작합니다.	Brings the device's picture and sound to the PC and controls it with mouse and keyboard.
+시작	Start
+{0} 의 화면을 엽니다	Opens the screen of {0}
+설정 지우기	Delete settings
+저장한 설정 '{0}' 을(를) 지울까요?	Delete the saved settings '{0}'?
+미리 정한 설정	Presets
+도구 막대가 있는 창	Window with a toolbar
+이 창 안에	Inside this window
+녹화 시작	Start recording
+지금 설정 저장…	Save current settings…
+명령 복사	Copy command
+켜져 있는 화면	Open screens
+끝내기	Close
+새 화면	New display
+녹화 중	Recording
+모두 끝내기	Close all
+조작	Control
+창 · 기기	Window
+녹화	Recording
+화면 크기	Picture size
+원래 크기	Original size
+초당 화면 수	Frames per second
+제한 없음	No limit
+화질 (비트레이트)	Quality (bit rate)
+기본 (8 Mbps)	Default (8 Mbps)
+소리 가져오기	Bring the sound
+Android 11 이상. 켜면 기기에서는 소리가 나지 않습니다.	Android 11 or newer. The device itself stays silent meanwhile.
+PC 에서 조작하기	Control from the PC
+기기 화면은 끄기	Keep the device's screen off
+PC 에서 보는 동안 휴대폰 화면만 꺼집니다. 전원 단추를 누르면 다시 켜집니다.	Only the phone's screen turns off while you view it on the PC. Its power button turns it on again.
+보는 동안 잠들지 않게	Keep awake while viewing
+항상 위에	Always on top
+영상 형식	Video format
+자동 (H.264)	Auto (H.264)
+영상 모아 두기	Video buffer
+ms — 늘리면 덜 끊기고 더 늦게 보임	ms. More means fewer stutters but more delay
+너비:높이:X:Y  예: 1080:1080:0:600	width:height:X:Y  e.g. 1080:1080:0:600
+가져오는 방향	Capture direction
+기기 그대로	As on the device
+지금 방향으로 고정	Lock the current direction
+좌우 뒤집기	Mirror left to right
+보여 주는 방향	Display direction
+기울이기	Tilt
+도 (시계 방향)	degrees (clockwise)
+다른 화면	Other display
+화면 번호 (빈칸 = 기본 화면)	Display number (empty = main display)
+영상 끄기 (소리만)	No picture (sound only)
+화면 번호 보기	List displays
+영상 변환기 보기	List video encoders
+Android 11 이상. 11 은 기기 화면이 켜져 있어야 합니다.	Android 11 or newer. On Android 11 the device's screen must be on.
+무엇을	Source
+기기에서 나는 소리	Sound of the device
+앱 소리 (Android 13+)	App sound (Android 13+)
+마이크 (가공 없이)	Microphone (unprocessed)
+마이크 (영상 촬영용)	Microphone (for video)
+마이크 (음성 인식용)	Microphone (for speech recognition)
+통화 소리 (막힌 기기가 많음)	Call sound (blocked on many devices)
+기기에서도 소리 내기 (앱 소리일 때, Android 13+)	Also play it on the device (app sound, Android 13+)
+소리 형식	Sound format
+자동 (Opus)	Auto (Opus)
+FLAC (무손실)	FLAC (lossless)
+RAW (무압축)	RAW (uncompressed)
+음질	Sound quality
+기본 (128 kbps)	Default (128 kbps)
+소리 모아 두기	Sound buffer
+ms (0 = 기본 50) — 끊기면 늘리세요	ms (0 = default 50). Raise it if the sound breaks up
+키보드	Keyboard
+자동	Auto
+글자 보내기 (기본)	Send text (default)
+실제 키보드처럼 (UHID, 한글 입력 추천)	Like a real keyboard (UHID, best for Korean)
+실제 키보드처럼 (AOA, USB)	Like a real keyboard (AOA, USB)
+마우스	Mouse
+자동 (터치)	Auto (touch)
+터치	Touch
+실제 마우스처럼 (UHID)	Like a real mouse (UHID)
+실제 마우스처럼 (AOA, USB)	Like a real mouse (AOA, USB)
+게임패드	Gamepad
+켜기 (UHID)	On (UHID)
+켜기 (AOA, USB)	On (AOA, USB)
+실제 마우스처럼 쓰면 커서가 창에 갇힙니다. 왼쪽 Alt 를 누르면 풀립니다.	With a real mouse the pointer stays locked in the window. Press the left Alt key to release it.
+클립보드 함께 쓰기	Share the clipboard
+마우스 올려놓기도 보내기	Also send mouse hovering
+키를 그대로 보내기 (게임용)	Send raw keys (for games)
+OTG: 화면 없이 키보드 · 마우스만 (USB, 디버깅 필요 없음)	OTG: only keyboard and mouse, no picture (USB, no debugging needed)
+전체 화면으로	Full screen
+창 테두리 없이	No window border
+창 비율을 자유롭게	Free window shape
+화면 맞추기	Fit the picture
+비율 지키기	Keep proportions
+창에 꽉 채우기	Fill the window
+PC 화면 보호기 막기	Keep the PC's screen saver off
+보는 동안 잠들지 않게 (충전 중)	Keep awake while viewing (when charging)
+사용 중으로 알리기	Report as in use
+충전 중이 아니어도 화면이 저절로 꺼지지 않습니다.	The screen doesn't turn off by itself even when it isn't charging.
+손가락 위치 보이기	Show touches
+끝낼 때 기기 화면 끄기	Turn the device's screen off at the end
+시작할 때 기기 화면 켜기	Turn the device's screen on at the start
+화면 꺼짐 시간	Screen timeout
+초 (0 = 기기 설정 그대로)	seconds (0 = as set on the device)
+보여 줄 것	What to show
+기기 화면	Device screen
+새 화면 (가상 화면)	New display (virtual)
+카메라 (Android 12+)	Camera (Android 12+)
+새 화면 크기	New display size
+예: 1920x1080/160 (빈칸 = 기기와 같게)	e.g. 1920x1080/160 (empty = same as the device)
+창 크기를 바꾸면 새 화면도 같이	Resize the new display with the window
+데스크톱 모드 (Android 17, 일부 기기)	Desktop mode (Android 17, some devices)
+새 화면에 홈 · 작업 표시줄 넣기	Home and taskbar on the new display
+끝내도 앱은 기기 화면으로 옮겨 계속	Move its apps to the device's screen at the end
+바로 열 앱	Open this app right away
+고르기…	Choose…
+패키지 이름	Package name
+뒤	Back
+앞	Front
+외장	External
+카메라 번호	Camera number
+빈칸 = 위에서 고른 쪽	Empty = the side chosen above
+카메라 크기	Camera size
+예: 1920x1080 (빈칸 = 비율로)	e.g. 1920x1080 (empty = by aspect ratio)
+카메라 비율	Aspect ratio
+센서 그대로	As the sensor
+카메라 초당 화면 수	Camera frames per second
+0 = 자동	0 = auto
+확대	Zoom
+예: 2 (빈칸 = 1배)	e.g. 2 (empty = 1x)
+플래시 켜기	Turn on the flash
+카메라 목록	List cameras
+카메라 크기 목록	List camera sizes
+화면을 볼 때 함께 녹화	Record while viewing
+파일 형식	File format
+MKV (갑자기 끊겨도 안전)	MKV (safe if interrupted)
+M4A (소리만)	M4A (sound only)
+Opus (소리만)	Opus (sound only)
+FLAC (소리만)	FLAC (sound only)
+WAV (소리만)	WAV (sound only)
+저절로 끝내기	Stop by itself
+초 (0 = 직접 끝낼 때까지)	seconds (0 = until you stop it)
+창 없이 녹화만	Record only, without a window
+저장 위치	Save to
+바꾸기…	Change…
+녹화를 저장할 폴더	Folder for recordings
+scrcpy 옵션 더하기	Extra scrcpy options
+아는 옵션을 그대로 (예: --print-fps)	Options you know, as they are (e.g. --print-fps)
+이 설정을 부를 이름	Name for these settings
+설정 저장	Save settings
+이미 있는 이름입니다. 다른 이름을 쓰세요.	That name already exists. Choose another one.
+녹화를 시작했습니다. '화면' 에서 끝낼 수 있습니다.	Recording started. You can stop it under 'Screen'.
+화면을 여는 중입니다.	Opening the screen.
+화면을 열지 못했습니다	Couldn't open the screen
+보기	View
+폴더 열기	Open folder
+캡처를 저장했습니다: {0}	Capture saved: {0}
+화면을 여는 중…	Opening the screen…
+알림창	Notifications
+돌리기	Rotate
+캡처를 저장했습니다	Capture saved
+끝났습니다	Finished
+네트워크	Network
+초당 화면 수 (맨 앞 앱)	Frames per second (front app)
+온도	Temperature
+프로세스 찾기	Search processes
+앱만	Apps only
+기록 저장…	Save record…
+프로세스	Process
+사용자	User
+이름 복사	Copy name
+로그에서 이 프로세스만 보기	Show only this process in the log
+코어 {0}개	{0} cores
+칩 최고	Hottest chip
+멈출 프로세스를 고르세요.	Select a process to stop.
+{0} 을(를) 멈출까요?	Stop {0}?
+저장하지 않은 내용은 사라질 수 있습니다.	Unsaved work may be lost.
+시스템 프로세스는 루트 권한이 없으면 멈출 수 없습니다.	System processes can't be stopped without root.
+화면 모양 · 연결 방법을 한 단계씩 다시 봅니다	Go through look and connection step by step again
+처음 설정 다시…	First-time setup again…
+무선으로 연결한 기기의 주소 기억하기	Remember the addresses of wirelessly connected devices
+컴퓨터와 기기를 잇는 프로그램입니다. 보통은 그대로 두면 됩니다	This program links the computer and the devices. Usually you can leave it as it is
+다른 프로그램이 켠 서버를 함께 쓰고 있습니다.	Sharing a server started by another program.
+서버 다시 켜기…	Restart server…
+무선 찾기 점검	Check wireless discovery
+무선 기기 찾기가 켜져 있습니다.	Wireless discovery is on.
+ADB 의 무선 찾기가 꺼져 있어 PhoneOnPc 가 직접 찾습니다.	ADB's wireless discovery is off, so PhoneOnPc searches by itself.
+PhoneOnPc 를 끝낼 때 PhoneOnPc 가 켠 서버도 끄기	Also stop the server PhoneOnPc started when PhoneOnPc closes
+쓸 ADB	ADB to use
+다른 adb.exe 고르기…	Choose another adb.exe…
+같이 든 것 쓰기	Use the bundled one
+같이 든 것 (Platform-Tools 37.0.4)	Bundled (Platform-Tools 37.0.4)
+PC 의 열쇠 지문 보기	Show this PC's key fingerprint
+기기의 허용 창에 나오는 지문과 비교할 수 있습니다	Compare it with the fingerprint in the device's permission window
+명령줄 (CLI)	Command line (CLI)
+터미널에서 PhoneOnPc 를 쓸 수 있습니다	You can use PhoneOnPc in a terminal
+함께 들어 있는 프로그램	Bundled programs
+화면 미러링은 Genymobile 의 scrcpy 5.2 (Apache 2.0), 기기 연결은 Google 의 Android SDK Platform-Tools 를 그대로 씁니다. PhoneOnPc 는 두 곳과 관계없는 독립 프로그램입니다.	Screen mirroring uses scrcpy 5.2 by Genymobile (Apache 2.0) and the device connection uses Google's Android SDK Platform-Tools, both unmodified. PhoneOnPc is independent and not affiliated with either.
+라이선스 보기	View licences
+아직 만든 열쇠가 없습니다. 기기를 처음 연결하면 만들어집니다.	There is no key yet. It is created when you connect a device for the first time.
+이 PC 의 ADB 열쇠 지문 (MD5)	ADB key fingerprint of this PC (MD5)
+'다시 찍기' 를 누르면 기기의 지금 화면이 여기에 보입니다	Press 'Capture again' to see the device's current screen here
+요소 살피기	Inspect elements
+눌러서 조작	Click to control
+요소	Element
+글자 · ID	Text · ID
+보호된 화면(은행 앱 · 일부 영상 앱)은 검게 나옵니다. Android 가 막는 것이라 바꿀 수 없습니다.\n\n찍은 화면은 '저장' 을 눌러야 파일로 남습니다.	Protected screens (banking apps, some video apps) come out black. Android blocks them, and this can't be changed.\n\nA capture becomes a file only when you press 'Save'.
+그림을 누르면 기기에서 그 자리를 누르고, 끌면 밉니다. 0.6초 이상 누르고 있으면 길게 누르기입니다.\n\n움직이는 화면을 바로 보며 조작하려면 '화면' 을 쓰세요.\n\n'매크로로 기록' 을 켜면 누른 순서가 매크로에 적힙니다.	Click the picture to tap that spot on the device, or drag to swipe. Holding for 0.6 seconds or more is a long press.\n\nTo control the moving screen live, use 'Screen'.\n\nTurn on 'Record as macro' to write down each step.
+기록 중 ({0}줄)	Recording ({0} lines)
+찍는 중…	Capturing…
+레이아웃을 읽는 중… (몇 초 걸립니다)	Reading the layout… (takes a few seconds)
+요소 {0}개	{0} elements
+기기에서 누르기	Tap on the device
+XPath 복사	Copy XPath
+ID 복사	Copy ID
+글자 복사	Copy text
+매크로로 기록	Record as macro
+그림 복사	Copy picture
+3초 뒤에 찍기	Capture in 3 seconds
+3초 뒤에 찍습니다.	Capturing in 3 seconds.
+레이아웃 저장 (XML)…	Save layout (XML)…
+저장 폴더 열기	Open save folder
+저장 폴더 바꾸기…	Change save folder…
+캡처를 저장할 폴더	Folder for captures
+다시 찍기	Capture again
+자주 쓰는 일을 모았습니다.	Things you do often, in one place.
+모두 복사	Copy all
+새로 읽기	Read again
+글자와 단추 보내기	Send text and buttons
+휴대폰에서 글자를 넣을 칸을 먼저 누른 뒤 보내세요	Tap the text field on the phone first, then send
+보낼 글자 (한글도 됩니다)	Text to send (any language)
+보냈습니다.	Sent.
+보내기	Send
+Enter 를 누르면 보낸 뒤 확인까지	Enter sends it and confirms
+PC 클립보드 → 기기	PC clipboard → device
+PC 클립보드에 글자가 없습니다.	There is no text on the PC clipboard.
+기기 클립보드에 넣었습니다.	Put on the device's clipboard.
+기기 클립보드 → PC	Device clipboard → PC
+기기 클립보드가 비어 있습니다.	The device's clipboard is empty.
+PC 클립보드로 가져왔습니다.	Copied to the PC clipboard.
+열기 · 인텐트	Open · intents
+https://… · geo:… · 앱 링크	https://… · geo:… · app links
+앱의 화면(액티비티) 골라 열기…	Pick a screen (activity) of an app…
+인텐트 직접 만들기…	Build an intent…
+Wi-Fi 설정	Wi-Fi settings
+개발자 옵션	Developer options
+디스플레이	Display
+화면 바꾸기	Change the display
+시험이 끝나면 '모두 원래대로' 를 누르세요	Press 'Reset all' when you are done testing
+해상도 · 밀도	Resolution · density
+해상도는 1080x2400, 밀도는 72~1000 으로 넣으세요.	Enter the resolution like 1080x2400 and a density from 72 to 1000.
+화면이 이상해지면 이 창의 '모두 원래대로' 로 되돌릴 수 있습니다. 바꿀까요?	If the screen looks wrong, 'Reset all' in this window brings it back. Change it?
+바꿨습니다.	Changed.
+테마 · 글자	Theme · text
+글자 130%	Text 130%
+글자 100%	Text 100%
+애니메이션	Animations
+켜기	On
+표시	Show
+손가락 위치	Touch position
+켜고 껐습니다.	Switched.
+레이아웃 테두리	Layout bounds
+충전 중 화면 켜 두기	Stay awake while charging
+모두 원래대로	Reset all
+원래대로 돌렸습니다.	Everything is back to normal.
+웹 페이지 검사	Web page inspection
+휴대폰의 Chrome 이나 앱 속 웹 페이지를 PC 의 개발자 도구로 봅니다 (Chrome · Edge 필요)	Look at pages in the phone's Chrome or inside apps with the PC's developer tools (needs Chrome or Edge)
+'찾기' 를 누르면 지금 열려 있는 페이지가 나옵니다.	Press 'Find' to list the pages that are open now.
+찾기	Find
+PC 와 기기의 포트를 잇습니다	Links ports of the PC and the device
+포트는 1~65535 숫자로 넣으세요.	Enter ports as numbers from 1 to 65535.
+이었습니다.	Linked.
+PC 포트 · 기기 포트	PC port · device port
+PC → 기기	PC → device
+기기 → PC	Device → PC
+PC → 기기: PC 의 localhost 로 기기 안의 서버에 접속 · 기기 → PC: 기기의 localhost 로 PC 의 서버에 접속	PC → device: reach a server on the device through the PC's localhost · Device → PC: reach a server on the PC through the device's localhost
+백업	Backup
+직접 설치한 앱(APK)과 사진 · 문서 같은 공용 폴더를 PC 에 저장합니다	Saves installed apps (APK) and shared folders such as photos and documents to the PC
+앱 안의 로그인 정보 · 대화 내용은 Android 가 막고 있어 저장할 수 없습니다. 중요한 앱은 그 앱의 백업 기능을 쓰세요.	Android doesn't allow saving sign-ins and chats inside apps. For important apps use their own backup function.
+백업하기…	Back up…
+되돌리기…	Restore…
+다시 시작 · 문제 기록	Restart · problem reports
+복구 모드…	Recovery…
+부트로더…	Bootloader…
+버그 리포트 저장…	Save bug report…
+몇 분 걸립니다. 파일에는 계정 · 앱 목록 같은 개인 정보가 들어 있으니 믿는 사람에게만 보내세요.	It takes a few minutes. The file contains personal details such as accounts and installed apps, so send it only to people you trust.
+모델	Model
+빌드	Build
+보안 패치	Security patch
+저장 공간	Storage
+Wi-Fi 주소	Wi-Fi address
+밖에서 열 수 있는 화면이 없는 앱입니다.	This app has no screen that can be opened from outside.
+열 화면 고르기	Pick a screen to open
+인텐트 만들기	Build an intent
+앱을 만들거나 시험할 때 씁니다. 필요한 칸만 채우세요.	For making or testing apps. Fill in only what you need.
+화면 열기 (start)	Open a screen (start)
+방송 (broadcast)	Broadcast (broadcast)
+서비스 (startservice)	Service (startservice)
+동작 (action)	Action
+데이터 (URI)	Data (URI)
+형식 (MIME)	Type (MIME)
+받을 곳	Target
+더할 값	Extras
+더할 값은 am 의 옵션 그대로: --es 이름 값  --ei 이름 숫자  --ez 이름 true	Extras use the options of am: --es name text  --ei name number  --ez name true
+더할 값에는 ; & | ` $ < > 를 쓸 수 없습니다.	Extras can't contain ; & | ` $ < >.
+결과	Result
+열려 있는 페이지가 없습니다. 앱 속 페이지는 앱이 검사를 허용한 경우에만 보입니다.	No pages are open. Pages inside apps appear only if the app allows inspection.
+검사	Inspect
+주소 복사	Copy address
+이은 포트가 없습니다.	No ports are linked.
+끊기	Unlink
+버그 리포트 만드는 중	Creating the bug report
+저장할 것을 고르세요.	Choose what to save.
+폴더 고르고 시작	Choose folder and start
+직접 설치한 앱 (APK)	Installed apps (APK)
+백업을 저장할 폴더	Folder for the backup
+백업하는 중	Backing up
+앱 {0}개와 파일 {1}개를 저장했습니다.	Saved {0} apps and {1} files.
+저장하지 못한 것 {0}개	{0} items couldn't be saved
+PhoneOnPc 백업 폴더 (backup.json 이 있는 곳)	PhoneOnPc backup folder (the one with backup.json)
+{0} 에서 {1} 에 만든 백업입니다. {2} 에 넣을 것을 고르세요. 이름이 같은 파일은 백업의 것으로 바뀝니다.	Backup of {0} made on {1}. Choose what to put on {2}. Files with the same name are replaced by those in the backup.
+파일 {0}개	{0} files
+되돌리는 중	Restoring
+앱 {0}개와 파일 {1}개를 넣었습니다.	Restored {0} apps and {1} files.
+넣지 못한 것 {0}개	{0} items couldn't be restored
+값	Value
+속성 (getprop)	Properties
+보안	Secure
+전역	Global
+이름 · 값으로 찾기	Search by name or value
+고치기…	Edit…
+더하기…	Add…
+값을 잘못 바꾸면 기기가 이상하게 움직일 수 있습니다. 바꾸기 전 값을 적어 두세요.	A wrong value can make the device misbehave. Note the old value before you change it.
+고칠 값을 고르세요.	Select a value to edit.
+ro. 로 시작하는 속성은 바꿀 수 없습니다.	Properties that start with ro. can't be changed.
+새로 넣을 이름	Name of the new entry
+더하기	Add
+이름에는 영문 · 숫자 · . _ - 만 쓸 수 있습니다.	Names can contain only letters, digits and . _ -
+값 바꾸기	Change value
+지금: {0}	Now: {0}
+(없음)	(none)
+바꿀 값: {0}	New value: {0}
+기기가 이 값을 바꾸지 못하게 막고 있습니다.	The device doesn't allow changing this value.
+값 복사	Copy value
+{0} 을(를) 지울까요? 기기가 기본값을 다시 씁니다.	Delete {0}? The device goes back to its default.
+[끝났습니다. Enter 를 누르면 다시 엽니다]	[Finished. Press Enter to open it again]
+여러 줄({0}줄)을 붙여 넣으면 줄마다 바로 실행됩니다. 붙여 넣을까요?	Pasting several lines ({0}) runs each line right away. Paste them?
+맨 앞에 떠 있는 화면	Screen in front
+배터리 자세히	Battery details
+메모리를 많이 쓰는 앱	Apps using the most memory
+Wi-Fi 정보	Wi-Fi info
+켜진 지 얼마나	Uptime
+탭 닫기	Close tab
+새 탭	New tab
+이 탭 닫기	Close this tab
+저장한 명령	Saved commands
+명령 고치기…	Edit commands…
+한 줄에 하나씩, '이름 = 명령' 으로 쓰세요.	One per line, written as 'name = command'.
+실험실	Labs
+아직 실제 기기에서 충분히 써 보지 못한 기능입니다. 기기에 따라 안 될 수 있습니다	Not yet tried enough on real devices. May not work on every one
+웹 페이지 검사 ('도구' 에 나타남)	Web page inspection (appears under 'Tools')
+OTG: 화면 없이 키보드 · 마우스만 ('화면 보기' 에 나타남)	OTG: only keyboard and mouse, no picture (appears under 'View screen')
+연결 방법	Connection
+기기 연결	Device connection
+앱	Apps
+버전	Version
+크기	Size
+꺼짐	Off
+홈	Home
+지우기	Delete
+위	Up
+좋음	Good
+시스템	System
+사진	Photos
+설치	Install
+고르기	Choose
+저장	Save
+이름 바꾸기	Rename
+미리 보기	Preview
+권한	Permissions
+{0}개	{0} items
+새 이름	New name
+설치하는 중…	Installing…
+그대로	As it is
+메모리	Memory
+되돌리기	Restore
+기기가 너무 많은 글을 보내 멈췄습니다.	Stopped, because the device sent too much text.
+폴더가 너무 깊거나 파일이 너무 많아 멈췄습니다.	Stopped, because there are too many files or the folders are nested too deep.
+PC 의 저장 공간이 모자라 묶음을 풀지 못했습니다.	The PC doesn't have enough free space to unpack this file.
+기기가 알려 준 페이지 정보가 올바르지 않습니다.	The device sent invalid page information.
+모르는 기기라 건너뜀: {0}	Skipped, not one of your devices: {0}
+기기의 5555 포트를 닫고 USB 로만	close port 5555 on the device, USB only
+무선 받기 끄기 (USB 로만)…	Stop accepting wireless (USB only)…
+{0} 의 무선 받기를 끌까요?	Stop {0} from accepting wireless connections?
+기기가 5555 번 포트를 닫고, 다음부터는 USB 케이블로만 연결합니다. 지금 연결은 끊깁니다.	The device closes port 5555 and from now on connects by USB cable only. The current connection ends.
+무선 받기를 껐습니다.	The device no longer accepts wireless connections.

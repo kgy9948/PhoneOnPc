@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- 쓰는 앱이 AdbSelf.allowRestart 를 쓰려면 자기 매니페스트에 WRITE_SECURE_SETTINGS 를 적어야 함 -->
+</manifest>
